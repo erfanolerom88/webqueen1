@@ -1,0 +1,19 @@
+{
+  "name": "@ui/tokens",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Design tokens source of truth: colors, spacing, radius, shadows, typography, z-index, and motion curves",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./tokens.css": "./dist/tokens.css"
+  },
+  "scripts": {
+    "build": "tsc && node scripts/build-css.mjs",
+    "check": "tsc --noEmit",
+    "lint": "eslint src"
+  }
+}

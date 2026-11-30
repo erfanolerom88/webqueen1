@@ -1,0 +1,33 @@
+{
+  "name": "@ui/fx",
+  "version": "0.0.1",
+  "private": true,
+  "description": "tsParticles and lightweight WebGL/GLSL shader effects with reduced-motion fallbacks",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "svelte": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "build": "svelte-check --tsconfig ./tsconfig.json",
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@tsparticles/engine": "^3.7.1",
+    "@tsparticles/slim": "^3.7.1",
+    "@ui/motion": "workspace:*",
+    "@ui/tokens": "workspace:*"
+  },
+  "peerDependencies": {
+    "svelte": "^5.0.0"
+  },
+  "devDependencies": {
+    "svelte": "^5.16.0",
+    "svelte-check": "^4.1.1",
+    "typescript": "^5.7.2"
+  }
+}
