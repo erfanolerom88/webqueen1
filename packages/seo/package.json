@@ -1,0 +1,27 @@
+{
+  "name": "@ui/seo",
+  "version": "0.0.1",
+  "private": true,
+  "description": "SeoHead component, JSON-LD schema builders, sitemap.xml and robots.txt helpers",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "svelte": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "build": "svelte-check --tsconfig ./tsconfig.json",
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "lint": "eslint src"
+  },
+  "peerDependencies": {
+    "svelte": "^5.0.0"
+  },
+  "devDependencies": {
+    "svelte": "^5.16.0",
+    "svelte-check": "^4.1.1",
+    "typescript": "^5.7.2"
+  }
+}

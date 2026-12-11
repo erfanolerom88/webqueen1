@@ -1,0 +1,32 @@
+{
+  "name": "@ui/core",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Base SvelteKit UI components (Bits UI primitives, token-skinned)",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "svelte": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "build": "svelte-check --tsconfig ./tsconfig.json",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@ui/motion": "workspace:*",
+    "@ui/tokens": "workspace:*",
+    "bits-ui": "^1.0.0"
+  },
+  "peerDependencies": {
+    "svelte": "^5.0.0"
+  },
+  "devDependencies": {
+    "svelte": "^5.16.0",
+    "svelte-check": "^4.1.1",
+    "typescript": "^5.7.2"
+  }
+}
